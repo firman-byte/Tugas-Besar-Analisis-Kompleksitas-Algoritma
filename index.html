@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TUGAS BESAR - AKA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1>TUGAS BESAR ANALISIS KOMPLEKSITAS ALGORITMA</h1>
+        <h2>
+          Analisis Efisiensi Algoritma Fibonacci (Iteratif dan Rekursif) pada
+          Simulasi Pertumbuhan Populasi Kelinci
+        </h2>
+
+        <div class="author">
+          <p>Disusun oleh:</p>
+          <ul>
+            <li>Nama : Moch Firmansyah</li>
+            <li>NIM : 103012400137</li>
+
+            <li>Nama : Listianto Hilmi Fauzaan</li>
+            <li>NIM : 103012400094</li>
+
+            <li>Nama : Muhammad Daffa</li>
+            <li>NIM : 103012400110</li>
+          </ul>
+        </div>
+      </header>
+
+      <main class="container">
+        <div class="input">
+          <label for="inputNilai">Masukan suku ke-n (Generasi Kelinci): </label>
+          <input type="number" id="inputNilai" placeholder="contoh : 10" />
+        </div>
+
+        <div class="button-group">
+          <button onclick="proccessRecursive()">Hitung (Rekursif)</button>
+          <button onclick="proccessIteratif()">Hitung (Iteratif)</button>
+        </div>
+
+        <div class="hasil">
+          <h3>Hasil Analisis :</h3>
+          <p id="resultOutput">Hasil Perhitungan: -</p>
+          <p id="executionTime">Waktu Eksekusi: -</p>
+        </div>
+      </main>
+    </div>
+    <script src="src/script.js"></script>
+  </body>
+</html>
